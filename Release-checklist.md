@@ -1,7 +1,7 @@
 - [ ] Commit all of your changes: 
 - [ ] Update version number (can also be minor or major, the following example bumps to version 1.1.1)
 ```
-bumpversion --new-version 1.1.1 snappass/__init__.py setup.py setup.cfg
+bumpversion --config-file setup.cfg patch | minor | major
 ```
 - [ ] Install the package again for local development, but with the new version number:
 ```
