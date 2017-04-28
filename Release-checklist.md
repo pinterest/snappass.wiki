@@ -1,5 +1,5 @@
 - [ ] Commit all of your changes: 
-- [ ] Update version number (can also be minor or major, the following example bumps a patch from 1.3.6 to 1.3.7)
+- [ ] Update version number (can also be minor or major, the following example bumps to version 1.1.1)
 ```
 bumpversion --new-version 1.1.1 snappass/__init__.py setup.py setup.cfg
 ```
