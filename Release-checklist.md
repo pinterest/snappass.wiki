@@ -12,7 +12,7 @@ python setup.py develop
 tox
 ```
 - [ ] Merge to master, and pull in changes locally
-- [ ] Release on PyPI by uploading both sdist and wheel (need ~/.pipyrc with pipy credentials) :
+- [ ] Release on PyPI by uploading both sdist and wheel (need ~/.pipyrc with credentials) :
 ```
 python setup.py sdist upload
 python setup.py bdist_wheel upload
