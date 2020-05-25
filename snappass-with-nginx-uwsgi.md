@@ -45,7 +45,7 @@ env = URL_PREFIX=/snappass
 6. Edit /etc/redis/redis.conf:
 ```
 protected-mode yes
-port 6379
+port 0
 tcp-backlog 511
 timeout 0
 tcp-keepalive 300
