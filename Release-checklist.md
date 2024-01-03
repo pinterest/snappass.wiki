@@ -31,7 +31,3 @@ deactivate
 - [ ] Push tags: `git push --tags`
 - [ ] Check the PyPI listing page to make sure that the README, release notes, and roadmap display properly. If not, copy and paste the RestructuredText into http://rst.ninjs.org/ to find out what broke the formatting.
 - [ ] Edit the release notes on GitHub
-
-
-------
-Inspired and adapted by the [Audrey's great checklist](https://gist.github.com/audreyr/5990987)
